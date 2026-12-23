@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+httpx>=0.27
+playwright==1.56.0        # browser end-to-end check (scripts/e2e_dashboard.py)

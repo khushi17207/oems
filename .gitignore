@@ -1,0 +1,11 @@
+.env
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+*.log
+e2e-shots/
+# written by the dashboard after every change (see database/students.sql header)
+database/dml_log.sql
+database/*.sql.tmp
